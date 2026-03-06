@@ -1,0 +1,4 @@
+﻿  array.cpp
+C:\Users\Артём\source\repos\1.4.oop\1.4.oop\array.cpp(13,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\Артём\source\repos\1.4.oop\1.4.oop\array.cpp(76,38): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Артём\source\repos\1.4.oop\1.4.oop\array.cpp(78,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
